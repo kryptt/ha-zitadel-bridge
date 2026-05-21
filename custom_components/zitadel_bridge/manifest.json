@@ -4,7 +4,8 @@
   "documentation": "https://github.com/kryptt/ha-zitadel-bridge",
   "issue_tracker": "https://github.com/kryptt/ha-zitadel-bridge/issues",
   "codeowners": ["@kryptt"],
+  "dependencies": ["http", "frontend"],
   "iot_class": "cloud_polling",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "requirements": []
 }
