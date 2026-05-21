@@ -1,11 +1,16 @@
 {
   "domain": "zitadel_bridge",
   "name": "Zitadel Bridge",
-  "codeowners": ["@kryptt"],
-  "dependencies": ["http", "frontend"],
+  "codeowners": [
+    "@kryptt"
+  ],
+  "dependencies": [
+    "http",
+    "frontend"
+  ],
   "documentation": "https://github.com/kryptt/ha-zitadel-bridge",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/kryptt/ha-zitadel-bridge/issues",
   "requirements": [],
-  "version": "0.1.2"
+  "version": "0.1.3"
 }
