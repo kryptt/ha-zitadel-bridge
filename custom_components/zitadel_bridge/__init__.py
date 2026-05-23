@@ -85,7 +85,9 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
         await hass.http.async_register_static_paths(
             [StaticPathConfig(f"/{DOMAIN}", str(www_dir), False)]
         )
-        add_extra_js_url(hass, CARD_URL_PATH)
+        # Card JS registered in lovelace_resources (persistent);
+        # add_extra_js_url is session-only and unreliable with Companion caching.
+        # add_extra_js_url(hass, CARD_URL_PATH)
 
     # 2. Register the token-mint endpoint.
     hass.http.register_view(

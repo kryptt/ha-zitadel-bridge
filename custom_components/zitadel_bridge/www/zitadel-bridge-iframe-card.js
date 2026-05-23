@@ -153,7 +153,9 @@ class ZitadelBridgeIframeCard extends HTMLElement {
   }
 }
 
-customElements.define('zitadel-bridge-iframe-card', ZitadelBridgeIframeCard);
+if (!customElements.get('zitadel-bridge-iframe-card')) {
+  customElements.define('zitadel-bridge-iframe-card', ZitadelBridgeIframeCard);
+}
 
 window.customCards = window.customCards || [];
 window.customCards.push({
