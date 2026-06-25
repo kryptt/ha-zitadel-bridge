@@ -1,14 +1,14 @@
-// zitadel-bridge-iframe-card — bootstraps a Domain=hr-home.xyz session
+// zitadel-bridge-iframe-card — bootstraps a Domain=example.com session
 // cookie via /api/zitadel_bridge/token, then mounts an iframe at the
-// supplied native URL (grafana.hr-home.xyz/..., scrutiny.hr-home.xyz/, …).
+// supplied native URL (grafana.example.com/..., scrutiny.example.com/, …).
 //
 // The cookie is JWKS-validated by Traefik's OIDC middleware via the
-// AuthorizationCookie path (fleet/ingress/middlewares.yaml). All
-// *.hr-home.xyz subdomains see the same cookie.
+// AuthorizationCookie path (your Traefik middleware config). All
+// *.example.com subdomains see the same cookie.
 //
 // Card config:
 //   type: custom:zitadel-bridge-iframe-card
-//   url: https://grafana.hr-home.xyz/d/cluster-health-overview/...?kiosk=true
+//   url: https://grafana.example.com/d/cluster-health-overview/...?kiosk=true
 //
 // Sizing options (same as the old card):
 //   aspect_ratio: "16:9"    # padding-top hack

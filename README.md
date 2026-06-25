@@ -84,7 +84,7 @@ Copy `custom_components/zitadel_bridge/` into your HA config's
 # configuration.yaml
 zitadel_bridge:
   issuer: https://zitadel.example.com
-  project_audience: "303042335007047983"   # Zitadel project ID
+  project_audience: "123456789012345678"   # Zitadel project ID
   cookie_domain: example.com               # eTLD+1 — shared by every
                                             # *.example.com subdomain
   # Optional:
@@ -99,9 +99,9 @@ full JSON blob Zitadel issues when you create a Machine User key — i.e.,
 ```json
 {
   "type": "serviceaccount",
-  "keyId": "373951791022211260",
+  "keyId": "234567890123456789",
   "key": "-----BEGIN RSA PRIVATE KEY-----\n…\n-----END RSA PRIVATE KEY-----\n",
-  "userId": "373951765034303676"
+  "userId": "345678901234567890"
 }
 ```
 
@@ -142,7 +142,7 @@ spec:
       Provider:
         Url: "https://zitadel.example.com"
         ClientId: "<your browser-flow client>"
-        ValidAudience: "303042335007047983"
+        ValidAudience: "123456789012345678"
       AuthorizationHeader:
         Name: "Authorization"        # existing — for service-to-service
       AuthorizationCookie:
